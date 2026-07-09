@@ -52,13 +52,6 @@ discount, and shipping details for every order line (2011–2014).
 Python · pandas · numpy · matplotlib · seaborn (notebook/EDA) · Streamlit · Plotly 
 (dashboard)
 
-## Repository Structure
-├── Task10_Superstore_Dashboard_Streamlit.ipynb   # Data cleaning + exploratory analysis notebook
-├── app.py                             # Streamlit dashboard application
-├── Global_Superstore.csv              # Dataset
-├── requirements.txt
-└── README.md
-
 ## How to Run
 
 **Notebook (data prep & analysis):**
